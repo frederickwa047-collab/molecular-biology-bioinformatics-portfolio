@@ -7,6 +7,6 @@ My portfolio for learning Python, molecular biology, bioinformatics and computat
 This folder contains my introductory python exercises.
 
 -'variables.py' - demonstrates variables and basic data types
--'collections.py' - demonstrates Python collections such as lists, tupules, sets and dictionaries
+-'collections.py' - demonstrates Python collections such as lists, tupules, sets and dictionaries.
 
 
